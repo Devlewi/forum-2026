@@ -162,26 +162,26 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#009e60] opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#009e60]" />
                 </span>
-                <span className="text-[#009e60] text-[10px] font-black uppercase font-serif">
+                <span className="text-[#009e60] text-[10px] font-extrabold uppercase ">
                   {sectionun.edition}
                 </span>
               </div>
 
-              <h1 className="text-4xl md:text-5xl lg:text-5xl text-[#009e60] font-black uppercase leading-[0.9] font-serif shadow-sm ">
+              <h1 className="text-3xl md:text-5xl lg:text-5xl text-[#009e60] font-extrabold uppercase leading-[0.9]  shadow-sm ">
                 <span className="text-[white]">{sectionun.ligne_1},</span>{" "}
                 <br />
-                <span className="">{sectionun.ligne_2}</span> <br />
+                <span className="">{sectionun.ligne_2}</span>
                 <span className="mt-2 text-[white]">
                   {sectionun.ligne_3}{" "}
                   <span className="text-[#C5A059]">{sectionun.ligne_4}</span>
                 </span>
               </h1>
 
-              <p className="text-[16px] text-slate-300 max-w-xl font-serif lg:mx-0 mx-auto leading-relaxed first-letter:uppercase">
-                {sectionun.description} <br />
+              <p className="text-[16px] text-slate-300 max-w-xl font-sans  lg:mx-0 mx-auto leading-relaxed first-letter:uppercase">
+                {sectionun.description} 
                 <span
-                  className="text-[15px] font-bold mt-6 
-                 flex items-center gap-2 text-white opacity-80 first-letter:uppercase font-serif 
+                  className="text-[15px] font-extrabold mt-2 
+                 flex items-center gap-2 text-white opacity-80 first-letter:uppercase  
                  justify-center md:justify-start 
                  md:border-l-2 md:border-[#C5A059] md:pl-4 pl-0 first-letter:uppercase"
                 >
@@ -196,7 +196,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
               <div className="pt-4">
                 <Link
                   href={getLink(sectionun.url_programme)}
-                  className="inline-block bg-white text-blue-950 border border-slate-100 px-10 py-4 rounded-lg font-black uppercase text-xs font-serif hover:bg-[#009e60] hover:text-white transition-all shadow-2xl hover:-translate-y-1"
+                  className="inline-block bg-white text-blue-950 border border-slate-100 px-10 py-4 rounded-lg font-extrabold uppercase text-xs  hover:bg-[#009e60] hover:text-white transition-all shadow-2xl hover:-translate-y-1"
                 >
                   {sectionun.libelle_programme}
                 </Link>
@@ -211,10 +211,10 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
               >
                 {/* ... (Contenu du formulaire identique à ton code précédent) ... */}
                 <div className="mb-8 text-center md:text-left">
-                  <h2 className="text-2xl font-black text-white uppercase font-serif leading-none">
+                  <h2 className="text-2xl font-extrabold text-white uppercase  leading-none">
                     {t("form.title")}
                   </h2>
-                  <p className="text-slate-400 text-[10px] font-bold uppercase font-serif mt-2">
+                  <p className="text-slate-400 text-[10px] font-extrabold uppercase  mt-2">
                     {t("form.subtitle")}
                   </p>
                 </div>
@@ -224,14 +224,14 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                 >
                   <div className="grid grid-cols-2 md:grid-cols-2 gap-3 md:gap-4">
                     <div className="relative group">
-                      <label className="text-[9px] font-black text-slate-400 uppercase font-serif mb-2 block">
+                      <label className="text-[9px] font-extrabold text-slate-400 uppercase  mb-2 block">
                         {t("form.labels.civility")}
                       </label>
                       <div className="relative">
                         <i className="fa-solid fa-user-check absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 group-focus-within:text-[#C5A059] transition-colors" />
                         <select
                           name="civilite"
-                          className="w-full font-serif pl-10 pr-10 py-[0.8rem] bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
+                          className="w-full  pl-10 pr-10 py-[0.8rem] bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
                           required
                           defaultValue=""
                         >
@@ -245,14 +245,14 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[9px] font-black text-slate-400 uppercase font-serif mb-2 block">
+                      <label className="text-[9px] font-extrabold text-slate-400 uppercase  mb-2 block">
                         {t("form.labels.title")}
                       </label>
                       <div className="relative">
                         <i className="fa-solid fa-medal absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 group-focus-within:text-[#C5A059] transition-colors" />
                         <select
                           name="rang"
-                          className="w-full font-serif pl-10 pr-10 py-[0.8rem] bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
+                          className="w-full  pl-10 pr-10 py-[0.8rem] bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
                           defaultValue=""
                         >
                           <option value="" disabled>
@@ -285,7 +285,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="text"
                         placeholder={t("form.placeholders.lastName")}
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                     <div className="relative group">
@@ -295,7 +295,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="text"
                         placeholder={t("form.placeholders.firstName")}
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                   </div>
@@ -307,7 +307,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="email"
                         placeholder="EX: NOM@ENTREPRISE.GA"
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                     <div className="relative group">
@@ -317,7 +317,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="text"
                         placeholder={t("form.placeholders.organization")}
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                   </div>
@@ -327,7 +327,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
 
                       <select
   name="secteur"
-  className="w-full pl-10 pr-10 py-[13px] bg-gray-100 font-serif border-none rounded-xl text-xs font-bold text-slate-500 outline-none focus:ring-2 focus:ring-blue-900 uppercase appearance-none cursor-pointer"
+  className="w-full pl-10 pr-10 py-[13px] bg-gray-100  border-none rounded-xl text-xs font-bold text-slate-500 outline-none focus:ring-2 focus:ring-blue-900 uppercase appearance-none cursor-pointer"
   defaultValue=""
 >
   <option value="" disabled>
@@ -348,7 +348,8 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
     "agribusiness",
     "conseil",
     "environnement",
-    "presse"
+    "presse",
+    "autre"
   ].map((key) => (
     <option key={key} value={key.toUpperCase()}>
       {t(`options.sectors.${key}`)}
@@ -364,7 +365,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="text"
                         placeholder={t("form.labels.nationality")}
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                   </div>
@@ -376,7 +377,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                     required
                     type="text"
                     placeholder={t("form.labels.country")} 
-                    className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                    className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                     />                       
                     </div>
                     <div className="relative group">
@@ -387,13 +388,13 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                         required
                         type="text"
                         placeholder={t("form.labels.city")}
-                        className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
+                        className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-blue-900 uppercase"
                       />
                     </div>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
                     <div className="relative group">
-                      <label className="text-[9px] font-black text-slate-400 uppercase tracking-widest mb-2 block">
+                      <label className="text-[9px] font-extrabold text-slate-400 uppercase tracking-widest mb-2 block">
                         {t("form.labels.whatsapp")}
                       </label>
                       <div className="relative">
@@ -404,12 +405,12 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                           required
                           type="tel"
                           placeholder="EX: +241 00 00 00 00"
-                          className="w-full font-serif pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-[#25D366] uppercase"
+                          className="w-full  pl-10 pr-4 py-3 py-[13px] bg-gray-100 border-none rounded-xl text-xs font-bold outline-none focus:ring-2 focus:ring-[#25D366] uppercase"
                         />
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[9px] font-black text-slate-400 uppercase tracking-widest mb-2 block">
+                      <label className="text-[9px] font-extrabold text-slate-400 uppercase tracking-widest mb-2 block">
                         {t("form.labels.photo")}
                       </label>
                       <div className="relative">
@@ -419,7 +420,7 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                           required
                           type="file"
                           accept="image/*"
-                          className="w-full font-serif pl-10 pr-4 py-[10px] bg-gray-100 border-none rounded-xl text-[10px] font-bold outline-none focus:ring-2 focus:ring-[#C5A059] uppercase cursor-pointer file:mr-4 file:py-1 file:px-2 file:rounded-lg file:border-0 file:text-[10px] file:font-black file:bg-[#C5A059]/10 file:text-[#C5A059] hover:file:bg-[#C5A059]/20 transition-all"
+                          className="w-full  pl-10 pr-4 py-[10px] bg-gray-100 border-none rounded-xl text-[10px] font-bold outline-none focus:ring-2 focus:ring-[#C5A059] uppercase cursor-pointer file:mr-4 file:py-1 file:px-2 file:rounded-lg file:border-0 file:text-[10px] file:font-extrabold file:bg-[#C5A059]/10 file:text-[#C5A059] hover:file:bg-[#C5A059]/20 transition-all"
                         />
                       </div>
                     </div>
@@ -428,10 +429,10 @@ const FirstHeaderSection = ({ sectionun, lang }: SectionUnProps) => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-[#009e60] text-white font-serif py-4 rounded-xl font-black uppercase text-xs hover:bg-green-600 transition-all shadow-lg transform hover:scale-[1.01] active:scale-95 flex items-center justify-center gap-3"
+                    className="w-full bg-[#009e60] text-white  py-4 rounded-xl font-extrabold uppercase text-xs hover:bg-green-600 transition-all shadow-lg transform hover:scale-[1.01] active:scale-95 flex items-center justify-center gap-3"
                   >
                     <div className="absolute inset-0 w-0 bg-gradient-to-r from-[#006837] to-[#009e60] transition-all duration-500 group-hover:w-full"></div>
-                    <span className="relative z-10 uppercase tracking-widest font-serif text-xs font-black flex items-center justify-center gap-3">
+                    <span className="relative z-10 uppercase  text-xs flex items-center justify-center gap-1">
                       {isSubmitting ? "Traitement..." : t("form.submit")}
                       <i
                         className={`fa-solid ${isSubmitting ? "fa-spinner fa-spin" : "fa-paper-plane"} text-[10px] transition-transform`}

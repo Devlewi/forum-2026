@@ -47,18 +47,18 @@ const FourfthPartSection = ({ sectionquatre, lang }: SectionQuatreProps) => {
       {/* HEADER */}
       <div className="flex flex-col md:flex-row items-center md:items-end justify-center md:justify-between mb-12 gap-6 text-center md:text-left mt-[-50px]">
         <div>
-          <span className="text-[#009e60] font-black text-xs uppercase font-serif block mb-2">
+          <span className="text-[#009e60]  text-xs uppercase font-extrabold block mb-2">
             {sectionquatre.sous_titre}
           </span>
-          <h2 className="text-2xl font-black text-blue-950 uppercase font-serif">
+          <h2 className="text-2xl  text-blue-950 uppercase font-extrabold">
             {sectionquatre.titre}
           </h2>
         </div>
-        <div className="h-[2px] flex-grow mx-8 bg-gray-100 hidden md:block mb-4" />
+        <div className="h-[2px] flex-grow mx-8 bg-gray-200 hidden md:block mb-4" />
         
         <Link
           href={currentT.blogPath}
-          className="text-[10px] font-black uppercase font-serif text-blue-900 hover:text-[#009e60] transition-colors md:mb-4"
+          className="text-[10px]  uppercase font-extrabold text-blue-900 hover:text-[#009e60] transition-colors md:mb-3  lg:mt-[0px] mt-[-10px]"
         >
           {currentT.viewAll} <i className="fa-solid fa-arrow-right ml-2" />
         </Link>
@@ -85,25 +85,26 @@ const FourfthPartSection = ({ sectionquatre, lang }: SectionQuatreProps) => {
                   alt={article.title} 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
                 />
-                <span className="absolute top-4 font-serif left-4 bg-blue-900 text-white text-[10px] font-black uppercase px-3 py-1 rounded-full flex items-center gap-1 z-10">
+                <span className="absolute top-4 font-extrabold left-4 bg-blue-900 text-white text-[10px]  uppercase px-3 py-1 rounded-full flex items-center gap-1 z-10">
                   <i className="fa-solid fa-tag" /> {article.category}
                 </span>
               </div>
 
               {/* CONTENT CONTAINER */}
               <div className="p-6 flex flex-col flex-grow">
-                <p className="text-[10px] font-serif text-slate-400 font-bold uppercase mb-2 flex items-center gap-1">
+                <p className="text-[10px] font-sans text-slate-400 font-bold uppercase mb-2 flex items-center gap-1">
                   <i className="fa-regular fa-calendar" /> {article.date}
                 </p>
-                <h3 className="text-md font-black text-blue-950 uppercase group-hover:text-green-600 transition-colors mb-3 line-clamp-2 min-h-[3rem]">
-                  {article.title}
-                </h3>
-                <div className="text-slate-500 text-sm font-serif mb-6 flex-grow">
-                  <p className="line-clamp-3 text-justify" dangerouslySetInnerHTML={{ __html: article.excerpt }} />
+                <h3 
+  className="text-md  text-blue-950 uppercase group-hover:text-green-600 transition-colors mb-3 line-clamp-2 min-h-[3rem]  hyphens-auto text-justfy [text-justify:inner-character] font-extrabold"
+  dangerouslySetInnerHTML={{ __html: article.title }}
+/>
+                <div className="text-slate-500 text-sm font-sans mb-6 flex-grow ">
+                  <p className="[text-justify:inner-character] line-clamp-2 hyphens-auto " dangerouslySetInnerHTML={{ __html: article.excerpt }} />
                 </div>
-
+                
                 {/* VISUAL BUTTON (Juste une div car le lien est global) */}
-                <div className="text-xs font-black font-serif uppercase text-blue-900 flex items-center gap-2 group-hover:gap-4 transition-all mt-auto">
+                <div className="text-xs font-extrabold uppercase text-blue-900 flex items-center gap-2 group-hover:gap-4 transition-all mt-auto">
                   {currentT.readMore}
                   <i className="fa-solid fa-arrow-right-long text-green-500" />
                 </div>

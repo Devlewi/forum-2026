@@ -42,9 +42,9 @@ export default function Navbar({ logoUrl }: NavbarProps) {
 */
 
   const handleLanguageChange = (newLocale: string) => {
-  // On définit le cookie pour le middleware
+  // Ajoutez un encodage correct et vérifiez le domaine si nécessaire
+  // 'max-age=31536000' est correct (1 an)
   document.cookie = `NEXT_LOCALE=${newLocale}; path=/; max-age=31536000; samesite=lax`;
-  // On garde localStorage si tu as d'autres scripts qui l'utilisent
   localStorage.setItem("locale", newLocale);
 };
 
@@ -88,11 +88,12 @@ export default function Navbar({ logoUrl }: NavbarProps) {
   return (
     <>
       {/* TOP BAR */}
-      <div className="bg-blue-900 text-white py-2 text-xs font-bold">
+      <div className="bg-blue-900 text-white py-2 text-xs font-extrabold">
         <div className="max-w-7xl mx-auto px-6 flex justify-end gap-4">
           {/* CORRECTION : Surbrillance basée sur currentLocale (déduit de l'URL) */}
           <Link 
-            href="/fr" 
+            href="/fr"
+            onClick={() => handleLanguageChange('fr')} // AJOUTER CECI 
             className={`hover:text-green-400 transition ${currentLocale === 'fr' ? 'text-green-400 border-b border-green-400' : 'opacity-70'}`}
           >
             FR
@@ -120,15 +121,15 @@ export default function Navbar({ logoUrl }: NavbarProps) {
 </Link>
 
           {/* MENU DESKTOP */}
-          <div className="hidden lg:flex items-center space-x-4 text-[11px] font-bold uppercase tracking-wider text-slate-600">
+          <div className="hidden lg:flex items-center space-x-4 text-[11px] uppercase tracking-wider text-slate-600">
             
-            <Link href={getLink("/")} className="font-serif px-2 py-1 hover:text-blue-900 transition uppercase">
+            <Link href={getLink("/")} className="font-extrabold px-2 py-1 hover:text-blue-900 transition uppercase">
               {t("accueil")}
             </Link>
 
             {/* Dropdown À Propos */}
             <div className="relative dropdown group h-20 flex items-center">
-              <button className="font-serif px-2 py-1 flex items-center gap-1 group-hover:text-blue-900 transition uppercase outline-none">
+              <button className="font-extrabold px-2 py-1 flex items-center gap-1 group-hover:text-blue-900 transition uppercase outline-none">
                 {t("apropos")} <i className="fa-solid fa-chevron-down text-[8px]" />
               </button>
               <div className="dropdown-menu hidden group-hover:block absolute top-full left-0 w-64 bg-white shadow-xl border-t-2 border-green-600 py-2">
@@ -136,7 +137,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
                   <Link 
                     key={item.href} 
                     href={getLink(item.href)} 
-                    className="font-serif block px-4 py-3 hover:bg-gray-50 border-b border-gray-100 uppercase text-[10px]"
+                    className="font-extrabold block px-4 py-3 hover:bg-gray-50 border-b border-gray-100 uppercase text-[10px]"
                   >
                     {item.label}
                   </Link>
@@ -146,7 +147,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
 
             {/* Dropdown Le Forum */}
             <div className="relative dropdown group h-20 flex items-center">
-              <button className="font-serif px-2 py-1 flex items-center gap-1 group-hover:text-blue-900 transition uppercase outline-none">
+              <button className="font-extrabold px-2 py-1 flex items-center gap-1 group-hover:text-blue-900 transition uppercase outline-none">
                 {t("forum")} <i className="fa-solid fa-chevron-down text-[8px]" />
               </button>
               <div className="dropdown-menu hidden group-hover:block absolute top-full left-0 w-64 bg-white shadow-xl border-t-2 border-green-600 py-2">
@@ -154,7 +155,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
                   <Link 
                     key={item.href} 
                     href={getLink(item.href)} 
-                    className="font-serif block px-4 py-3 hover:bg-gray-50 border-b border-gray-100 uppercase text-[10px]"
+                    className="font-extrabold block px-4 py-3 hover:bg-gray-50 border-b border-gray-100 uppercase text-[10px]"
                   >
                     {item.label}
                   </Link>
@@ -162,10 +163,10 @@ export default function Navbar({ logoUrl }: NavbarProps) {
               </div>
             </div>
 
-            <Link href={getLink("/actualites")} className="font-serif px-2 py-1 hover:text-blue-900 transition uppercase">{t("actualites")}</Link>
-            <Link href={getLink("/inscription")} className="font-serif px-2 py-1 hover:text-green-900 transition uppercase font-semibold">{t("inscription")}</Link>
-            <Link href={getLink("/mediatheque")} className="font-serif px-2 py-1 hover:text-green-900 transition uppercase font-semibold">{t("mediatheque")}</Link>
-            <Link href={getLink("/contact")} className="font-serif px-2 py-1 hover:text-blue-900 transition uppercase">{t("contact")}</Link>
+            <Link href={getLink("/actualites")} className="font-extrabold px-2 py-1 hover:text-blue-900 transition uppercase">{t("actualites")}</Link>
+            <Link href={getLink("/inscription")} className="font-extrabold px-2 py-1 hover:text-green-900 transition uppercase">{t("inscription")}</Link>
+            <Link href={getLink("/mediatheque")} className="font-extrabold px-2 py-1 hover:text-green-900 transition uppercase">{t("mediatheque")}</Link>
+            <Link href={getLink("/contact")} className="font-extrabold px-2 py-1 hover:text-blue-900 transition uppercase">{t("contact")}</Link>
           </div>
 
           {/* BURGER */}
@@ -193,7 +194,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
             {/* Lien Accueil */}
             <Link 
               href={getLink("/")} 
-              className="py-3 text-xl font-serif font-black text-blue-950 uppercase border-b border-slate-50"
+              className="py-3 text-xl font-extrabold  text-blue-950 uppercase border-b border-slate-50"
             >
               {t("accueil")}
             </Link>
@@ -201,7 +202,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
             {/* Accordéon À Propos */}
             <div>
               <button 
-                className="w-full flex font-serif justify-between items-center py-4 text-xl font-black text-blue-950 uppercase border-b border-slate-50" 
+                className="w-full flex font-extrabold justify-between items-center py-4 text-xl  text-blue-950 uppercase border-b border-slate-50" 
                 onClick={() => toggleAccordion("propos")}
               >
                 {t("apropos")}
@@ -212,7 +213,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
                   <Link 
                     key={item.href} 
                     href={getLink(item.href)} 
-                    className="py-3 font-serif px-4 text-sm font-black text-blue-900 uppercase flex items-center"
+                    className="py-3 font-extrabold px-4 text-sm  text-blue-900 uppercase flex items-center"
                   >
                     <i className="fa-solid fa-circle mr-3 text-[#009e60] opacity-40 text-[6px]" />
                     <span>{item.label}</span>
@@ -224,7 +225,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
             {/* Accordéon Forum */}
             <div>
               <button 
-                className="w-full flex font-serif justify-between items-center py-4 text-xl font-black text-blue-950 uppercase border-b border-slate-50" 
+                className="w-full flex font-extrabold justify-between items-center py-4 text-xl  text-blue-950 uppercase border-b border-slate-50" 
                 onClick={() => toggleAccordion("forum")}
               >
                 {t("forum")}
@@ -235,7 +236,7 @@ export default function Navbar({ logoUrl }: NavbarProps) {
                   <Link 
                     key={item.href} 
                     href={getLink(item.href)} 
-                    className="py-3 font-serif px-4 text-sm font-black text-blue-900 uppercase flex items-center"
+                    className="py-3 font-extrabold px-4 text-sm  text-blue-900 uppercase flex items-center"
                   >
                     <i className="fa-solid fa-circle mr-3 text-[#009e60] opacity-40 text-[6px]" />
                     <span>{item.label}</span>
@@ -247,28 +248,28 @@ export default function Navbar({ logoUrl }: NavbarProps) {
             {/* Liens simples */}
             <Link 
               href={getLink("/actualites")} 
-              className="py-3 text-xl font-black uppercase text-blue-950 font-serif border-b border-slate-50"
+              className="py-3 text-xl  uppercase text-blue-950 font-extrabold border-b border-slate-50"
             >
               {t("actualites")}
             </Link>
 
             <Link 
               href={getLink("/inscription")} 
-              className="py-3 text-xl font-black uppercase text-blue-950 font-serif border-b border-slate-50"
+              className="py-3 text-xl  uppercase text-blue-950 font-extrabold border-b border-slate-50"
             >
               {t("inscription")}
             </Link>
 
             <Link 
               href={getLink("/mediatheque")} 
-              className="py-3 text-xl font-black uppercase text-blue-950 font-serif border-b border-slate-50"
+              className="py-3 text-xl  uppercase text-blue-950 font-extrabold border-b border-slate-50"
             >
               {t("mediatheque")}
             </Link>
 
             <Link 
               href={getLink("/contact")} 
-              className="py-3 text-xl font-black uppercase text-blue-950 font-serif border-b border-slate-50"
+              className="py-3 text-xl  uppercase text-blue-950 font-extrabold border-b border-slate-50"
             >
               {t("contact")}
             </Link>

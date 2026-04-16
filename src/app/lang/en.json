@@ -123,7 +123,7 @@
       "badge": "Archives - Multimedia",
       "titre1": "Media Center",
       "titre2": "& archives",
-      "sousTitre": "Explore our exclusive galleries and dive back into the highlight sequences. An immersive look at the decision-makers and innovations transforming our continent."
+      "sousTitre": "Photos, videos, speeches, official documents, and panel summaries will be available here after the Forum concludes."
     },
     "grid": {
       "label": "Media Center",
@@ -205,7 +205,8 @@
         "agribusiness": "Agribusiness/Agriculture",
         "conseil": "Consultancy",
         "environnement": "Environment & Sustainable Development",
-        "presse": "Press & Media"
+        "presse": "Press & Media",
+        "autre": "Other"
       },
       "countries": {
         "gabon": "GABON",
@@ -221,7 +222,7 @@
     "badge": "Forum News",
     "titre1": "Latest News",
     "titre2": "from the Forum",
-    "sousTitre": "Find all the latest news, key initiatives, and highlights from the Libreville Forum here"
+    "sousTitre": "Here you will find official announcements, press releases, interviews, and information regarding the preparations for the Libreville International Forum."
   },
   "categories": {
     "communique": "Press Releases",

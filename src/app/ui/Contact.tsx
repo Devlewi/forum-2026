@@ -72,7 +72,7 @@ export default function Contact({ locale }: { locale: string }) {
   if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#f8fafc]">
-        <div className="animate-pulse text-slate-400 font-serif text-[10px] uppercase tracking-widest">
+        <div className="animate-pulse text-slate-400 font-sans text-[10px] uppercase tracking-widest">
           Chargement...
         </div>
       </div>
@@ -106,20 +106,20 @@ export default function Contact({ locale }: { locale: string }) {
               <div className="flex items-center justify-center lg:justify-start gap-4 mb-6">
                 <div className="inline-flex items-center gap-3">
                   <span className="w-8 h-[2px] bg-[#C5A059]" />
-                  <span className="text-[12px] lg:text-[16px] font-black uppercase font-serif tracking-widest text-[#C5A059]">
+                  <span className="text-[12px] lg:text-[16px]  uppercase font-extrabold tracking-widest text-[#C5A059]">
                     {apiData.content.badge || t('info.badge')}
                   </span>
                   <span className="w-8 h-[2px] bg-[#C5A059] lg:hidden" />
                 </div>
               </div>
               
-              <h2 className="text-3xl md:text-4xl font-serif font-bold leading-tight tracking-tighter text-[#0A1F44] mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold leading-tight tracking-tighter text-[#0A1F44] mb-6">
                 {apiData.content.title}
               </h2>
               
               {/* Utilisation de dangerouslySetInnerHTML pour supporter le formatage WP/ACF */}
               <div 
-                className="text-slate-500 font-serif text-base mb-12 max-w-md mx-auto lg:mx-0 text-justify leading-relaxed hyphens-auto"
+                className="text-slate-500 font-sans text-base mb-12 max-w-md mx-auto lg:mx-0 text-justify leading-relaxed hyphens-auto"
                 dangerouslySetInnerHTML={{ __html: apiData.content.description }}
               />
             </div>
@@ -128,7 +128,7 @@ export default function Contact({ locale }: { locale: string }) {
             <div className="lg:col-span-7 lg:mt-[-10px] mt-[-90px]">
               <div className="relative bg-white p-8 md:p-12 rounded-[2.5rem] shadow-[0_50px_100px_-20px_rgba(10,31,68,0.12)] border border-slate-100">
                 {status.type && (
-                    <div className={`mb-8 p-4 rounded-xl text-center text-sm font-serif transition-all animate-in fade-in slide-in-from-top-2 ${
+                    <div className={`mb-8 p-4 rounded-xl text-center text-sm font-sans transition-all animate-in fade-in slide-in-from-top-2 ${
                       status.type === 'success' ? 'bg-green-50 text-green-700 border border-green-100' : 'bg-red-50 text-red-700 border border-red-100'
                     }`}>
                       {status.message}
@@ -137,7 +137,7 @@ export default function Contact({ locale }: { locale: string }) {
                 <form onSubmit={handleSubmit} className="space-y-7">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t('form.nameLabel')}
                       </label>
                       <div className="relative">
@@ -147,12 +147,12 @@ export default function Contact({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t('form.namePlaceholder')}
-                          className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm font-serif"
+                          className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm font-sans"
                         />
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t('form.emailLabel')}
                       </label>
                       <div className="relative">
@@ -162,21 +162,21 @@ export default function Contact({ locale }: { locale: string }) {
                           required
                           type="email"
                           placeholder="Ex: contact@entreprise.com"
-                          className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm font-serif"
+                          className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm font-sans"
                         />
                       </div>
                     </div>
                   </div>
 
                   <div className="relative group">
-                    <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                    <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                       {t('form.subjectLabel')}
                     </label>
                     <div className="relative">
                       <i className="fa-solid fa-list-check absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 group-focus-within:text-[#006837] transition-colors" />
                       <select 
                         name="subject"
-                        className="w-full bg-slate-50 font-serif border border-slate-100 rounded-xl py-4 pl-12 pr-10 outline-none focus:bg-white focus:border-[#006837] focus:ring-4 focus:ring-[#006837]/5 transition-all text-sm appearance-none cursor-pointer text-slate-600"
+                        className="w-full bg-slate-50 font-sans border border-slate-100 rounded-xl py-4 pl-12 pr-10 outline-none focus:bg-white focus:border-[#006837] focus:ring-4 focus:ring-[#006837]/5 transition-all text-sm appearance-none cursor-pointer text-slate-600"
                       >
                         <option value={t('form.subjects.info')}>{t('form.subjects.info')}</option>
                         <option value={t('form.subjects.accrit')}>{t('form.subjects.accrit')}</option>
@@ -188,7 +188,7 @@ export default function Contact({ locale }: { locale: string }) {
                   </div>
 
                   <div className="relative group">
-                    <label className="text-[10px] font-black font-serif text-slate-400 uppercase tracking-widest mb-3 block">
+                    <label className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest mb-3 block">
                       {t('form.messageLabel')}
                     </label>
                     <div className="relative">
@@ -198,7 +198,7 @@ export default function Contact({ locale }: { locale: string }) {
                         required
                         rows={5}
                         placeholder={t('form.messagePlaceholder')}
-                        className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm resize-none font-serif"
+                        className="w-full bg-slate-50 border border-slate-100 rounded-xl py-4 pl-12 pr-4 outline-none focus:bg-white focus:border-[#C5A059] focus:ring-4 focus:ring-[#C5A059]/5 transition-all text-sm resize-none font-sans"
                       />
                     </div>
                   </div>
@@ -209,7 +209,7 @@ export default function Contact({ locale }: { locale: string }) {
                     className="relative group overflow-hidden w-full bg-[#0A1F44] text-white font-bold py-5 rounded-xl transition-all duration-500 shadow-lg hover:shadow-[#0A1F44]/20 active:scale-[0.99] disabled:opacity-70"
                   >
                     <div className="absolute inset-0 w-0 bg-gradient-to-r from-[#006837] to-[#008a4a] transition-all duration-500 group-hover:w-full"></div>
-                    <span className="relative z-10 uppercase tracking-widest font-serif text-xs flex items-center justify-center gap-3">
+                    <span className="relative z-10 uppercase tracking-widest font-sans text-xs flex items-center justify-center gap-1">
                       {isSubmitting ? "Envoi en cours..." : t('form.submit')}
                       <i className={`fa-solid ${isSubmitting ? 'fa-spinner fa-spin' : 'fa-paper-plane'} text-[10px] transition-transform`} />
                     </span>

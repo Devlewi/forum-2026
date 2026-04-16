@@ -11,11 +11,11 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
-        hostname: "controlpanelchc.cynomedia.com",
+        hostname: "controlpanel.demoforumlibreville.cynomedia.com",
         pathname: "/wp-content/uploads/**",
       },        
     ],
-    domains: ['cameroun-eco.com','controlpanelchc.cynomedia.com','siteco-frontend.vercel.app','siteco.cynomedia-africa.com','client.cynomedia-africa.com','googleads.g.doubleclick.net'],
+    domains: ['formum-libreville.com','controlpanel.demoforumlibreville.cynomedia.com','forum-frontendv2.vercel.app','adserver.cynomedia.com','googleads.g.doubleclick.net'],
   },
   async redirects() {
     return [

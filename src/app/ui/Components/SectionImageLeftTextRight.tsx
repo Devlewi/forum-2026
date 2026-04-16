@@ -43,19 +43,19 @@ const SectionImageLeftTextRight = ({
             <div className="flex items-center gap-4 mb-2">
               <div className="inline-flex items-center gap-3">
                 <span className="w-8 h-[2px] bg-[#C5A059]" />
-                <span className="text-[12px] lg:text-[16px] font-black uppercase font-serif tracking-widest text-[#C5A059]">
+                <span className="text-[12px] lg:text-[16px]  uppercase font-extrabold tracking-widest text-[#C5A059]">
                   {badge}
                 </span>
               </div>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-serif font-bold leading-[1.1] tracking-tighter text-[#0A1F44] ">
+            <h2 className="text-4xl lg:text-5xl font-bold leading-[1.1] tracking-tighter text-[#0A1F44] hyphens-auto text-justif [text-justify:inner-character]">
               {title}
             </h2>
           </div>
           
           <div className="w-full max-w-xl">
             {/* Utilisation de text-slate-500 pour une meilleure lisibilité et inter-word pour la justification */}
-            <div className="text-base text-slate-500 font-serif leading-relaxed text-justify [text-justify:inter-word] whitespace-pre-line hyphens-auto text-justify [text-justify:inner-character]">
+            <div className="text-base text-slate-500 font-sans leading-relaxed text-justify [text-justify:inter-word] whitespace-pre-line hyphens-auto text-justify [text-justify:inner-character]">
               {description}
             </div>
           </div>

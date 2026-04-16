@@ -38,13 +38,13 @@ const ThirdPartSection = ({ sectiontrois }: SectionTroisProps) => {
             <div className="space-y-4">
               <div className="flex items-center gap-4">
                 <span className="w-12 h-[1px] bg-[#C5A059]" />
-                <span className="text-[#C5A059] text-[10px] font-black uppercase font-serif">
+                <span className="text-[#C5A059] text-[10px] uppercase font-extrabold">
                   {sectiontrois.element_1}
                 </span>
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#0A1F44] leading-[1.1] font-serif">
-                {sectiontrois.element_2}
-                <span className="text-[#006837] ml-2">
+              <h2 className="text-3xl md:text-4xl text-[#0A1F44] leading-[1.1] font-extrabold hyphens-auto [text-justify:inner-character]">
+                {sectiontrois.element_2}&nbsp;
+                <span className="text-[#006837] ml-0">
                   {sectiontrois.element_3}
                 </span>
               </h2>
@@ -52,26 +52,27 @@ const ThirdPartSection = ({ sectiontrois }: SectionTroisProps) => {
 
             <div className="space-y-5">
               {/* Injection du HTML de l'API (élément <p>) */}
+              {/*  border-l-4 border-[#C5A059] pl-6  */}
               <div 
-                className="text-md text-[#0A1F44] font-serif leading-relaxed border-l-4 border-[#C5A059] pl-6 text-justify"
+                className="text-md text-[#0A1F44] font-sans leading-relaxedtext-justify mt-[-10px]"
                 dangerouslySetInnerHTML={{ __html: sectiontrois.element_4 }}
               />
             </div>
 
             <div className="flex flex-wrap justify-center lg:justify-start gap-8 pt-6 border-t border-slate-100">
               <div className="flex flex-col text-center lg:text-left">
-                <span className="text-[#C5A059] text-[9px] font-black uppercase font-serif">
+                <span className="text-[#C5A059] text-[9px]  uppercase font-extrabold">
                   {sectiontrois.element_5_ligne_1}
                 </span>
-                <span className="text-[#0A1F44] font-bold text-[11px] font-serif">
+                <span className="text-[#0A1F44]  text-[11px] font-extrabold">
                   {sectiontrois.element_5_ligne_2}
                 </span>
               </div>
               <div className="flex flex-col text-center lg:text-left">
-                <span className="text-[#C5A059] text-[9px] font-black uppercase font-serif">
+                <span className="text-[#C5A059] text-[9px]  uppercase font-extrabold">
                   {sectiontrois.element_6_ligne_1}
                 </span>
-                <span className="text-[#0A1F44] font-bold text-[11px] font-serif">
+                <span className="text-[#0A1F44]  text-[11px] font-extrabold">
                   {sectiontrois.element_6_ligne_2}
                 </span>
               </div>
@@ -92,7 +93,7 @@ const ThirdPartSection = ({ sectiontrois }: SectionTroisProps) => {
                     className="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110"
                     alt={sectiontrois.image.alt || "Libreville 2026"}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A1F44]/50 via-transparent to-transparent opacity-60"></div>
+                  <div className="absolute inset-0  bg-gradient-to-t from-[#0A1F44]/50 via-transparent to-transparent opacity-60"></div>
                 </div>
               </div>
 
@@ -100,13 +101,13 @@ const ThirdPartSection = ({ sectiontrois }: SectionTroisProps) => {
               <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 bg-[#0A1F44] px-6 py-3 rounded-xl shadow-2xl border border-white/10 flex items-center justify-center gap-3 min-w-max z-20">
                 <i className="fa-solid fa-location-dot text-[#C5A059] text-xs" />
                 <div className="flex flex-col items-center text-center">
-                  <span className="text-white text-[10px] font-black uppercase font-serif leading-tight">
+                  <span className="text-white text-[10px]  uppercase font-extrabold leading-tight">
                     {sectiontrois.element_7_ligne_1}
                   </span>
-                  <span className="text-white text-[10px] font-black uppercase font-serif leading-tight">
+                  <span className="text-white text-[10px]  uppercase font-extrabold leading-tight">
                     {sectiontrois.element_7_ligne_2}
                   </span>
-                  <span className="text-slate-400 text-[8px] uppercase tracking-[0.2em]">
+                  <span className="text-slate-400 text-[8px] font-sans uppercase tracking-[0.2em]">
                     {sectiontrois.element_7_ligne_3}
                   </span>
                 </div>

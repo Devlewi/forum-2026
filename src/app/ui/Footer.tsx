@@ -125,7 +125,7 @@ const handleSubscribe = async (e: React.FormEvent) => {
                 </Link>
               </div>
               <div className="space-y-3">
-                <p className="text-slate-400 text-[9px] font-black uppercase font-serif leading-relaxed">
+                <p className="text-slate-400 text-[9px]  uppercase font-sans leading-relaxed">
                   {t('Footer.newsletter.text')}
                 </p>
                 <form onSubmit={handleSubscribe} className="flex flex-row items-center gap-2 w-full max-md:max-w-md">
@@ -141,7 +141,7 @@ const handleSubscribe = async (e: React.FormEvent) => {
                   <button 
                     type="submit" 
                     disabled={status === "loading"}
-                    className="bg-[#009e60] hover:bg-green-700 text-white px-3 py-3 rounded-md text-[9px] font-black uppercase font-serif transition-all shadow-lg shadow-green-900/20 whitespace-nowrap disabled:bg-slate-700"
+                    className="bg-[#009e60] hover:bg-green-700 text-white px-3 py-3 rounded-md text-[9px]  uppercase font-sans transition-all shadow-lg shadow-green-900/20 whitespace-nowrap disabled:bg-slate-700"
                   >
                     {status === "loading" ? "..." : t('Footer.newsletter.button')}
                   </button>
@@ -157,10 +157,10 @@ const handleSubscribe = async (e: React.FormEvent) => {
 
           {/* ZONE 2 : À PROPOS */}
           <div className={columnStyle}>
-            <h3 className="text-[#1d89db] font-black text-[11px] uppercase mb-8 font-serif tracking-widest flex items-center gap-2">
+            <h3 className="text-[#1d89db] font-extrabold  text-[11px] uppercase mb-8 font-sans tracking-widest flex items-center gap-2">
                {t('nav.apropos')}
             </h3>
-            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-serif">
+            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-sans">
               {menuItems.apropos.map((item, index) => (
                 <li key={index}>
                   <Link href={`/${locale}${item.href}`} className="hover:text-white transition block">- {item.label}</Link>
@@ -171,10 +171,10 @@ const handleSubscribe = async (e: React.FormEvent) => {
 
           {/* ZONE 3 : LE FORUM */}
           <div className={columnStyle}>
-            <h3 className="text-[#1d89db] font-black text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
+            <h3 className="text-[#1d89db] font-extrabold text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
                {t('nav.forum')}
             </h3>
-            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-serif">
+            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-sans">
               {menuItems.forum.map((item, index) => (
                 <li key={index}>
                   <Link href={`/${locale}${item.href}`} className="hover:text-white transition block">- {item.label}</Link>
@@ -185,10 +185,10 @@ const handleSubscribe = async (e: React.FormEvent) => {
 
           {/* ZONE 4 : EXPLORER */}
           <div className={columnStyle}>
-            <h3 className="text-[#1d89db] font-black text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
+            <h3 className="text-[#1d89db] font-extrabold text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
               {t('Footer.explorer')}
             </h3>
-            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-serif">
+            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-sans">
               {menuItems.explorer.map((item, index) => (
                 <li key={index}>
                   <Link href={`/${locale}${item.href}`} className="hover:text-white transition block">- {item.label}</Link>
@@ -199,10 +199,10 @@ const handleSubscribe = async (e: React.FormEvent) => {
 
           {/* ZONE 5 : CONTACT */}
           <div className={columnStyle}>
-            <h4 className="text-[#1d89db] font-black text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
+            <h4 className="text-[#1d89db] font-extrabold text-[11px] uppercase mb-8 tracking-widest flex items-center gap-2">
                {t('nav.contact')}
             </h4>
-            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-serif">
+            <ul className="space-y-4 text-[10px] font-bold text-slate-400 uppercase font-sans">
               <li className="flex items-start gap-2">
                 <i className="fa-solid fa-building-columns text-[#009e60] text-xs mt-0.5" />
                 <span>{t('Footer.contact.org')}</span>
@@ -217,7 +217,7 @@ const handleSubscribe = async (e: React.FormEvent) => {
 
         {/* --- BOTTOM BAR --- */}
         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-[9px] font-black text-slate-600 uppercase font-serif">
+          <p className="text-[9px]  text-slate-600 uppercase font-sans">
             © 2026 Forum International de Libreville | {t('Footer.rights')}
           </p>
           

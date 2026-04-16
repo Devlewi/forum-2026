@@ -28,19 +28,19 @@ const LogoGrid = ({
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         {/* Header de la section */}
         <div className="text-center mb-16">
-          <span className="text-[#C5A059] text-[10px] font-black uppercase font-serif block mb-4 tracking-widest">
+          <span className="text-[#C5A059] text-[10px]  uppercase font-extrabold block mb-4 tracking-widest">
             {badge}
           </span>
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-white mb-6">
+          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
             {title} {titleAccent && (
-              <span className="text-[#C5A059] block md:inline font-serif">
+              <span className="text-[#C5A059] block md:inline font-sans">
                 {titleAccent}
               </span>
             )}
           </h2>
           {description && (
-            <p className="text-slate-300 font-serif text-sm md:text-base max-w-2xl mx-auto leading-relaxed opacity-80 italic">
-              &quot;{description}&quot;
+            <p className="text-slate-300 font-sans text-sm md:text-base max-w-2xl mx-auto leading-relaxed opacity-80 italic">
+              {description}
             </p>
           )}
         </div>
@@ -49,7 +49,7 @@ const LogoGrid = ({
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-12 items-center justify-items-center">
           {logos.map((logo, index) => (
             <div key={index} className="group flex flex-col items-center justify-center w-full">
-              <div className="w-full h-auto min-h-[130px] md:min-h-[150px] bg-white/[0.08] backdrop-blur-lg rounded-2xl flex items-center justify-center p-4 border border-white/10 hover:border-[#C5A059]/40 hover:bg-white/[0.12] transition-all duration-500 cursor-pointer shadow-xl">
+              <div className="w-full h-auto min-h-[130px] md:min-h-[150px] bg-white backdrop-blur-lg rounded-2xl flex items-center justify-center p-4 border border-white/10 hover:border-[#C5A059]/40 hover:bg-white/[0.12] transition-all duration-500 cursor-pointer shadow-xl">
                 <img
                   src={logo.src}
                   alt={logo.alt}

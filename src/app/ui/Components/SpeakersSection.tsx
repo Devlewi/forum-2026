@@ -19,7 +19,7 @@ interface SpeakersSectionProps {
 
 const SpeakersSection: React.FC<SpeakersSectionProps> = ({ 
   title = "Intervenants de Prestige", 
-  subtitle = "Des leaders d'opinion et décideurs engagés pour l'avenir du continent.", 
+  //subtitle = "Des leaders d'opinion et décideurs engagés pour l'avenir du continent.", 
   badge = "Les Intervenants.",
   speakers 
 }) => {
@@ -32,17 +32,19 @@ const SpeakersSection: React.FC<SpeakersSectionProps> = ({
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-4">
               <span className="w-12 h-[2px] bg-[#C5A059]" />
-              <span className="text-[12px] lg:text-[16px] font-black uppercase font-serif tracking-widest text-[#C5A059]">
+              <span className="text-[12px] lg:text-[16px]  uppercase font-extrabold tracking-widest text-[#C5A059]">
                 {badge}
                 </span>
             </div>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-[#162554]">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#162554]">
               {title}
             </h2>
           </div>
-          <p className="text-slate-500 font-serif max-w-sm text-md leading-relaxed">
+          {/*          
+          <p className="text-slate-500 font-sans max-w-sm text-md leading-relaxed">
             {subtitle}
           </p>
+          */}
         </div>
 
         {/* Grille des Intervenants */}
@@ -54,7 +56,7 @@ const SpeakersSection: React.FC<SpeakersSectionProps> = ({
                 <img 
                   src={speaker.image} 
                   alt={speaker.name}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110  group-hover:grayscale-0"
                 />
                 
                 {/* Overlay de couleur au survol (bas de l'image) */}
@@ -65,7 +67,7 @@ const SpeakersSection: React.FC<SpeakersSectionProps> = ({
                 
                 {/* Badge Catégorie */}
                 <div className="absolute top-4 right-4">
-                  <span className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-[9px] font-black text-[#162554] uppercase tracking-tighter shadow-sm">
+                  <span className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-[9px]  text-[#162554] uppercase tracking-tighter shadow-sm font-extrabold">
                     {speaker.category}
                   </span>
                 </div>
@@ -73,14 +75,14 @@ const SpeakersSection: React.FC<SpeakersSectionProps> = ({
 
               {/* Infos Speaker */}
               <div className="space-y-1 px-2">
-                <h4 className="text-xl font-serif font-bold text-[#162554] group-hover:text-opacity-80 transition-colors">
+                <h4 className="text-xl font-bold text-[#162554] group-hover:text-opacity-80 transition-colors">
                   {speaker.name}
                 </h4>
-                <p className="text-sm font-serif font-bold text-[#C5A059] uppercase tracking-widest italic">
+                <p className="text-sm font-bold text-[#C5A059] uppercase tracking-widest italic">
                   {speaker.role}
                 </p>
                 <div className="pt-2">
-                   <p className="text-slate-400 text-xs font-serif leading-tight border-l-2 border-slate-200 pl-3">
+                   <p className="text-slate-400 text-xs font-bold leading-tight border-l-2 border-slate-200 pl-3">
                     {speaker.organization}
                   </p>
                 </div>

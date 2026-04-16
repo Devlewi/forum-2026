@@ -59,11 +59,11 @@ const FifthPartSection = ({ sectioncinq, lang }: SectionCinqProps) => {
         {/* HEADER */}
         <div className="flex flex-col md:flex-row items-center md:items-end justify-center md:justify-between mb-12 gap-6 text-center md:text-left mt-[-50px]">
           <div>
-            <span className="text-[#009e60] font-black text-xs uppercase font-serif block mb-2">{sectioncinq.sous_titre}</span>
-            <h2 className="text-2xl font-black text-blue-950 uppercase font-serif">{sectioncinq.titre}</h2>
+            <span className="text-[#009e60]  text-xs uppercase font-extrabold block mb-2">{sectioncinq.sous_titre}</span>
+            <h2 className="text-2xl  text-blue-950 uppercase font-extrabold">{sectioncinq.titre}</h2>
           </div>
-          <div className="h-[2px] flex-grow mx-8 bg-gray-100 hidden md:block mb-4" />
-          <Link href={currentT.albumPath} className="text-[10px] font-black uppercase font-serif text-blue-900 hover:text-[#009e60] transition-colors md:mb-4">
+          <div className="h-[2px] flex-grow mx-8 bg-gray-200 hidden md:block mb-4" />
+          <Link href={currentT.albumPath} className="text-[10px]  uppercase font-extrabold text-blue-900 hover:text-[#009e60] transition-colors md:mb-4 lg:mt-[0px] mt-[-10px]">
             {currentT.viewAlbum} <i className="fa-solid fa-arrow-right ml-2" />
           </Link>
         </div>
@@ -81,7 +81,7 @@ const FifthPartSection = ({ sectioncinq, lang }: SectionCinqProps) => {
                 onClick={() => setSelectedItem(item)}
                 className="group relative overflow-hidden rounded-2xl bg-slate-900 aspect-video shadow-md cursor-pointer"
               >
-                <div className={`absolute top-4 right-4 z-20 backdrop-blur-md text-white text-[8px] font-black uppercase font-serif px-2 py-1 rounded border ${isVideo ? "bg-black/50 border-white/20" : "bg-white/10 border-white/10"}`}>
+                <div className={`absolute top-4 right-4 z-20 backdrop-blur-md text-white text-[8px]  uppercase font-extrabold px-2 py-1 rounded border ${isVideo ? "bg-black/50 border-white/20" : "bg-white/10 border-white/10"}`}>
                   {isVideo ? currentT.videoBadge : currentT.photoBadge}
                 </div>
 
@@ -96,7 +96,7 @@ const FifthPartSection = ({ sectioncinq, lang }: SectionCinqProps) => {
                 <img src={previewImage} className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${isVideo ? "opacity-60 group-hover:opacity-40" : "opacity-80 group-hover:opacity-100"}`} alt={item.titre} />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/90 via-transparent to-transparent flex flex-col justify-end p-6">
-                  <p className="text-white font-black text-xs uppercase font-serif leading-tight" dangerouslySetInnerHTML={{ __html: item.titre }} />
+                  <p className="text-white  text-xs uppercase font-sans leading-tight" dangerouslySetInnerHTML={{ __html: item.titre }} />
                 </div>
               </motion.div>
             );
@@ -140,7 +140,7 @@ const FifthPartSection = ({ sectioncinq, lang }: SectionCinqProps) => {
                 />
               )}
               <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
-                <h3 className="text-white font-serif font-black uppercase text-lg" dangerouslySetInnerHTML={{ __html: selectedItem.titre }} />
+                <h3 className="text-white font-sans  uppercase text-lg" dangerouslySetInnerHTML={{ __html: selectedItem.titre }} />
               </div>
             </motion.div>
           </motion.div>

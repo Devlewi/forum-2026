@@ -56,7 +56,7 @@ export default function PhilosophieDuForumUI({ locale }: { locale: string }) {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-white flex items-center justify-center">
-        <div className="animate-pulse text-slate-400 font-serif uppercase tracking-widest text-xs">
+        <div className="animate-pulse text-slate-400 font-extrabold uppercase tracking-widest text-xs">
           Chargement...
         </div>
       </div>

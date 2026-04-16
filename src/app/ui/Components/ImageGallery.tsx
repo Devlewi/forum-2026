@@ -56,11 +56,11 @@ const ImageGallery = ({ badge, title, images }: ImageGalleryProps) => {
         <div className="mb-12 text-center lg:text-left">
           <div className="inline-flex items-center gap-3 mb-4">
             <span className="w-10 h-[1px] bg-[#C5A059]" />
-            <span className="text-[#C5A059] text-[10px] font-black uppercase font-serif tracking-widest">
+            <span className="text-[#C5A059] text-[10px]  uppercase font-extrabold tracking-widest">
               {badge}
             </span>
           </div>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#0A1F44]">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#0A1F44]">
             {title}
           </h2>
         </div>
@@ -82,13 +82,13 @@ const ImageGallery = ({ badge, title, images }: ImageGalleryProps) => {
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
               />
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <span className="flex items-center gap-2 text-white text-[10px] font-black uppercase tracking-[0.2em] bg-[#0A1F44]/60 backdrop-blur-md px-5 py-3 rounded-full border border-white/20 shadow-xl transition-transform duration-300 group-hover:scale-110 pointer-events-auto">
+                <span className="flex font-extrabold items-center gap-2 text-white text-[10px]  uppercase tracking-[0.2em] bg-[#0A1F44]/60 backdrop-blur-md px-5 py-3 rounded-full border border-white/20 shadow-xl transition-transform duration-300 group-hover:scale-110 pointer-events-auto">
                   <Maximize2 size={12} className="text-[#C5A059]" />
                   Agrandir
                 </span>
               </div>
               <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-[#0A1F44]/90 via-[#0A1F44]/40 to-transparent">
-                <p className="text-white text-[10px] font-black uppercase font-serif tracking-widest">
+                <p className="text-white text-[10px]  uppercase font-sans tracking-widest">
                   {image.label}
                 </p>
               </div>
@@ -140,10 +140,10 @@ const ImageGallery = ({ badge, title, images }: ImageGalleryProps) => {
 
             {/* Label - Légère animation de fondu aussi */}
             <div key={`label-${selectedIndex}`} className="mt-6 text-center animate-in fade-in duration-700 delay-100">
-                <p className="text-[#C5A059] text-[10px] font-black uppercase tracking-[0.3em] mb-1">
+                <p className="text-[#C5A059] text-[10px]  uppercase tracking-[0.3em] mb-1">
                     Image {selectedIndex + 1} / {images.length}
                 </p>
-                <p className="text-white font-serif text-lg md:text-xl">
+                <p className="text-white font-sans text-lg md:text-xl">
                     {images[selectedIndex].label}
                 </p>
             </div>

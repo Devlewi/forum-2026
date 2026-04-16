@@ -33,22 +33,22 @@ const SimpleHeader = ({ texte1, texte2, texte3, texte4 }:SimpleHeaderProps) => {
         <div className="relative z-10 text-center px-6 max-w-5xl mx-auto py-20">
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="h-[1px] w-8 bg-[#C5A059]/50" />
-            <span className="text-[#C5A059] font-serif font-black lg:text-[16px] text-[12px] uppercase tracking-widest">
+            <span className="text-[#C5A059] font-extrabold  lg:text-[16px] text-[12px] uppercase tracking-widest">
               {texte1 || "..."}
             </span>
             <span className="h-[1px] w-8 bg-[#C5A059]/50" />
           </div>
 
-          <h1 className="text-3xl md:text-7xl font-serif font-bold text-white leading-[1.2] mb-8">
+          <h1 className="text-3xl md:text-7xl font-sans font-bold text-white leading-[1.2] mb-8">
             <span className="block opacity-95">{texte2 || "Nous contacter"}</span>
-            <span className="relative inline-block text-transparent font-serif bg-clip-text bg-gradient-to-br from-[#009e60] via-[#00ff99] to-[#C5A059] px-4">
+            <span className="relative inline-block text-transparent font-sans bg-clip-text bg-gradient-to-br from-[#009e60] via-[#00ff99] to-[#C5A059] px-4">
               {texte3 || "..."}              
             </span>
           </h1>
 
 
 {/*
-<p className="text-slate-300 mt-4 lg:text-[20px] text-[14px] max-w-2xl mx-auto leading-relaxed border-t border-white/10 pt-6 font-serif text-center hyphens-auto">
+<p className="text-slate-300 mt-4 lg:text-[20px] text-[14px] max-w-2xl mx-auto leading-relaxed border-t border-white/10 pt-6 font-sans text-center hyphens-auto">
   <span className="text-[#C5A059] text-2xl lg:text-3xl align-middle mr-2 leading-none">
     &ldquo;
   </span>
@@ -66,7 +66,7 @@ const SimpleHeader = ({ texte1, texte2, texte3, texte4 }:SimpleHeaderProps) => {
   <div className="absolute -top-4 -left-4 w-8 h-8 border-t-2 border-l-2 border-[#C5A059]"></div>
   <div className="absolute -bottom-4 -right-4 w-8 h-8 border-b-2 border-r-2 border-[#C5A059]"></div>
 
-  <p className="text-white lg:text-[24px] text-[16px] leading-relaxed font-serif text-center px-8 py-4 font-medium tracking-wide bg-white/5 backdrop-blur-sm rounded-sm">
+  <p className="text-white lg:text-[24px] text-[16px] leading-relaxed font-sans text-center px-8 py-4 font-medium tracking-wide bg-white/5 backdrop-blur-sm rounded-sm">
     {texte4 || "..."}
   </p>
 </div>

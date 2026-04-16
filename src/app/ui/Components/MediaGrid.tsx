@@ -102,7 +102,7 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
               <button
                 key={filter.key}
                 onClick={() => setActiveFilter(filter.key)}
-                className={`px-8 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all duration-300 ${
+                className={`px-8 py-2.5 rounded-full text-[10px]  uppercase tracking-widest transition-all duration-300 font-extrabold ${
                   activeFilter === filter.key 
                   ? "bg-[#0A1F44] text-white shadow-lg scale-105" 
                   : "bg-slate-50 text-slate-400 hover:bg-slate-100"
@@ -118,18 +118,18 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
             <input 
               type="text"
               placeholder={t("searchPlaceholder")}
-              className="w-full bg-slate-50 border border-slate-100 rounded-2xl py-4 pl-12 pr-4 outline-none text-[10px] font-black tracking-widest focus:ring-1 focus:ring-[#C5A059] transition-all"
+              className="w-full font-extrabold bg-slate-50 border border-slate-100 rounded-2xl py-4 pl-12 pr-4 outline-none text-[10px]  tracking-widest focus:ring-1 focus:ring-[#C5A059] transition-all"
               onChange={(e) => setSearchTerm(e.target.value)}
             />
           </div>
         </div>
 
         {/* --- GRILLE --- */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
           {currentItems.length > 0 ? (
             currentItems.map((item) => (
               <article key={item.id} className="group cursor-pointer" onClick={() => setSelectedMedia(item)}>
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[2.5rem] mb-6 shadow-sm bg-slate-100">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[0.5rem] mb-6 shadow-sm bg-slate-100">
                   <img 
                     src={item.thumbnail} 
                     alt={item.title} 
@@ -143,7 +143,7 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
                   </div>
 
                   <div className="absolute top-5 left-5">
-                    <span className="px-4 py-1.5 rounded-full text-[8px] font-black uppercase tracking-widest text-white bg-black/40 backdrop-blur-md">
+                    <span className="px-4 py-1.5 rounded-full text-[8px] font-extrabold uppercase tracking-widest text-white bg-black/40 backdrop-blur-md">
                       {item.type}
                     </span>
                   </div>
@@ -152,18 +152,18 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
                 <div className="space-y-3 px-2">
                   <div className="flex items-center gap-3">
                     <span className="w-6 h-[1px] bg-[#C5A059]" />
-                    <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest">
+                    <p className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest">
                       {formatDate(item.date, locale)}
                     </p>
                   </div>
-                  <h3 className="text-xl font-serif font-bold text-[#0A1F44] leading-tight group-hover:text-[#006837] transition-colors">
+                  <h3 className="text-xl font-bold text-[#0A1F44] leading-tight group-hover:text-[#006837] transition-colors">
                     {item.title}
                   </h3>
                 </div>
               </article>
             ))
           ) : (
-            <div className="col-span-full py-20 text-center text-slate-400 font-serif italic">
+            <div className="col-span-full py-20 text-center text-slate-400 font-sans italic">
               {t("noResults")}
             </div>
           )}
@@ -171,7 +171,7 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
 
         {/* --- PAGINATION LOCALE --- */}
         {totalPages > 1 && (
-          <div className="flex justify-center items-center gap-4 mt-20 font-serif">
+          <div className="flex justify-center items-center gap-4 mt-20 font-sans">
             <button
               disabled={currentPage === 1}
               onClick={() => handlePageChange(currentPage - 1)}
@@ -231,10 +231,10 @@ const MediaGrid: React.FC<MediaGridProps> = ({ items }) => {
               )}
               
               <div className="mt-8 text-center max-w-2xl px-4">
-                <span className="text-[#C5A059] text-[10px] font-black uppercase tracking-[0.3em] mb-3 block font-serif">
+                <span className="text-[#C5A059] text-[10px]  uppercase tracking-[0.3em] mb-3 block font-sans">
                    {formatDate(selectedMedia.date, locale)}
                 </span>
-                <h2 className="text-white text-2xl md:text-3xl font-serif font-bold leading-tight">
+                <h2 className="text-white text-2xl md:text-3xl font-sans font-bold leading-tight">
                   {selectedMedia.title}
                 </h2>
               </div>

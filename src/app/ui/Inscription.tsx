@@ -129,7 +129,7 @@ export default function Inscription({ locale }: { locale: string }) {
   if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
-        <div className="animate-pulse text-slate-400 font-serif text-[10px] uppercase tracking-widest">Chargement...</div>
+        <div className="animate-pulse text-slate-400 font-sans text-[10px] uppercase tracking-widest">Chargement...</div>
       </div>
     );
   }
@@ -154,17 +154,17 @@ export default function Inscription({ locale }: { locale: string }) {
             <div className="lg:col-span-5 flex flex-col items-center lg:items-start lg:sticky lg:mt-[-20px] mt-[-50px]">
               <div className="inline-flex items-center gap-4 mb-6">
                 <span className="w-12 h-[1px] bg-[#C5A059]" />
-                <span className="text-[12px] lg:text-[16px] font-black uppercase font-serif tracking-widest text-[#C5A059]">
+                <span className="text-[12px] lg:text-[16px]  uppercase font-extrabold tracking-widest text-[#C5A059]">
                   {apiData?.content?.badge || t("info.badge")}
                 </span>
                 <span className="w-12 h-[1px] bg-[#C5A059] lg:hidden" />
               </div>
 
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#0A1F44] leading-tight mb-6 text-center lg:text-left">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#0A1F44] leading-tight mb-6 text-center lg:text-left">
                 {apiData?.content?.title || t("info.title")}
               </h2>
 
-              <p className="text-slate-500 font-serif text-base leading-relaxed hyphens-auto text-justify [text-justify:inner-character]">
+              <p className="text-slate-500 font-sans text-base leading-relaxed hyphens-auto text-justify [text-justify:inner-character]">
                 {apiData?.content?.description || t("info.title")}
               </p>
 
@@ -178,14 +178,14 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* Civilité & Titre */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest font-serif mb-3 block">
+                      <label className="text-[10px]  text-slate-400 uppercase tracking-widest font-extrabold mb-3 block">
                         {t("form.labels.civility")}
                       </label>
                       <div className="relative">
                         <i className="fa-solid fa-user-check absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 group-focus-within:text-[#C5A059] transition-colors" />
                         <select
                           name="civilite"
-                          className="w-full font-serif pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
+                          className="w-full font-sans pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
                           required
                           defaultValue=""
                         >
@@ -199,14 +199,14 @@ export default function Inscription({ locale }: { locale: string }) {
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest font-serif mb-3 block">
+                      <label className="text-[10px]  text-slate-400 uppercase tracking-widest font-extrabold mb-3 block">
                         {t("form.labels.title")}
                       </label>
                       <div className="relative">
                         <i className="fa-solid fa-medal absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 group-focus-within:text-[#C5A059] transition-colors" />
                         <select
                           name="rang"
-                          className="w-full font-serif pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
+                          className="w-full font-sans pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] appearance-none cursor-pointer transition-all"
                           defaultValue=""
                         >
                           <option value="" disabled>
@@ -233,7 +233,7 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* Nom & Prénom */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.lastName")}
                       </label>
                       <div className="relative">
@@ -243,12 +243,12 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.placeholders.lastName")}
-                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif transition-all"
+                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans transition-all"
                         />
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.firstName")}
                       </label>
                       <div className="relative">
@@ -258,7 +258,7 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.placeholders.firstName")}
-                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif transition-all"
+                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans transition-all"
                         />
                       </div>
                     </div>
@@ -267,7 +267,7 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* Email & Organisation */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.email")}
                       </label>
                       <div className="relative">
@@ -277,12 +277,12 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="email"
                           placeholder="EX: NOM@ENTREPRISE.GA"
-                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif transition-all"
+                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans transition-all"
                         />
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.organization")}
                       </label>
                       <div className="relative">
@@ -292,7 +292,7 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.placeholders.organization")}
-                          className="w-full font-serif pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] transition-all"
+                          className="w-full font-sans pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] transition-all"
                         />
                       </div>
                     </div>
@@ -301,14 +301,14 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* Secteur & Nationalité */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.sector")}
                       </label>
                       <div className="relative group">
                         <i className="fa-solid fa-briefcase absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 text-[12px] group-focus-within:text-[#0A1F44] transition-colors" />
                         <select
                           name="secteur"
-                          className="w-full pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif appearance-none cursor-pointer transition-all"
+                          className="w-full pl-10 pr-10 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold text-slate-600 outline-none focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans appearance-none cursor-pointer transition-all"
                           defaultValue=""
                         >
                             <option value="" disabled>
@@ -329,7 +329,8 @@ export default function Inscription({ locale }: { locale: string }) {
                             "agribusiness",
                             "conseil",
                             "environnement",
-                            "presse"
+                            "presse",
+                            "autre"
                           ].map((key) => (
                             <option key={key} value={key.toUpperCase()}>
                               {t(`options.sectors.${key}`)}
@@ -340,7 +341,7 @@ export default function Inscription({ locale }: { locale: string }) {
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-serif font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold  text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.nationality")}
                       </label>
                       <div className="relative">
@@ -350,7 +351,7 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.labels.nationality")}
-                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif transition-all"
+                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans transition-all"
                         />
                       </div>
                     </div>
@@ -359,7 +360,7 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* Pays & Ville */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest font-serif mb-3 block">
+                      <label className="text-[10px]  text-slate-400 uppercase tracking-widest font-extrabold mb-3 block">
                         {t("form.labels.country")}
                       </label>
                       <div className="relative">
@@ -370,13 +371,13 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.labels.country")} 
-                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-serif transition-all"
+                          className="w-full pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] font-sans transition-all"
                         />
                         
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest font-serif mb-3 block">
+                      <label className="text-[10px]  text-slate-400 uppercase tracking-widest font-extrabold mb-3 block">
                         {t("form.labels.city")}
                       </label>
                       <div className="relative">
@@ -386,7 +387,7 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="text"
                           placeholder={t("form.labels.city")}
-                          className="w-full font-serif pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] transition-all"
+                          className="w-full font-sans pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#0A1F44]/5 focus:border-[#0A1F44] transition-all"
                         />
                       </div>
                     </div>
@@ -395,7 +396,7 @@ export default function Inscription({ locale }: { locale: string }) {
                   {/* WhatsApp & Photo */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest font-serif mb-3 block">
+                      <label className="text-[10px]  text-slate-400 uppercase tracking-widest font-extrabold mb-3 block">
                         {t("form.labels.whatsapp")}
                       </label>
                       <div className="relative">
@@ -405,12 +406,12 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="tel"
                           placeholder="EX: +241 00 00 00 00"
-                          className="w-full font-serif pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#25D366]/10 focus:border-[#25D366] transition-all"
+                          className="w-full font-sans pl-10 pr-4 py-4 bg-gray-50 border border-slate-100 rounded-xl text-xs font-bold outline-none focus:bg-white focus:ring-4 focus:ring-[#25D366]/10 focus:border-[#25D366] transition-all"
                         />
                       </div>
                     </div>
                     <div className="relative group">
-                      <label className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-3 block">
+                      <label className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest mb-3 block">
                         {t("form.labels.photo")}
                       </label>
                       <div className="relative">
@@ -420,7 +421,7 @@ export default function Inscription({ locale }: { locale: string }) {
                           required
                           type="file"
                           accept="image/*"
-                          className="w-full font-serif pl-10 pr-4 py-[11px] bg-gray-50 border border-slate-100 rounded-xl text-[10px] font-bold outline-none focus:ring-4 focus:ring-[#C5A059]/10 focus:border-[#C5A059] cursor-pointer file:mr-4 file:py-1 file:px-2 file:rounded-lg file:border-0 file:text-[9px] file:font-black file:bg-[#C5A059]/10 file:text-[#C5A059] hover:file:bg-[#C5A059]/20 transition-all"
+                          className="w-full font-sans pl-10 pr-4 py-[11px] bg-gray-50 border border-slate-100 rounded-xl text-[10px] font-bold outline-none focus:ring-4 focus:ring-[#C5A059]/10 focus:border-[#C5A059] cursor-pointer file:mr-4 file:py-1 file:px-2 file:rounded-lg file:border-0 file:text-[9px] file: file:bg-[#C5A059]/10 file:text-[#C5A059] hover:file:bg-[#C5A059]/20 transition-all"
                         />
                       </div>
                     </div>
@@ -432,7 +433,7 @@ export default function Inscription({ locale }: { locale: string }) {
                     className="relative group overflow-hidden w-full bg-[#009e60] text-white py-5 rounded-xl transition-all duration-500 shadow-xl hover:shadow-[#009e60]/20 active:scale-[0.98] disabled:opacity-70"
                   >
                     <div className="absolute inset-0 w-0 bg-gradient-to-r from-[#006837] to-[#009e60] transition-all duration-500 group-hover:w-full"></div>
-                    <span className="relative z-10 uppercase tracking-widest font-serif text-xs font-black flex items-center justify-center gap-3">
+                    <span className="relative z-10 uppercase tracking-widest font-extrabold text-xs  flex items-center justify-center gap-3">
                       {isSubmitting ? "Traitement..." : t("form.submit")}
                       <i
                         className={`fa-solid ${isSubmitting ? "fa-spinner fa-spin" : "fa-paper-plane"} text-[10px] transition-transform`}

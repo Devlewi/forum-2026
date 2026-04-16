@@ -124,7 +124,7 @@
       "badge": "Archives - Multimédia",
       "titre1": "Médiathèque",
       "titre2": "& archives",
-      "sousTitre": "Explorez nos galeries exclusives et replongez dans les séquences marquantes."
+      "sousTitre": "Photos, vidéos, discours, documents officiels et synthèses des panels seront disponibles dans cet espace à l’issue du Forum."
     },
     "grid": {
       "label": "Médiathèque",
@@ -206,7 +206,8 @@
         "agribusiness": "Agribusiness/Agriculture",
         "conseil": "Conseil",
         "environnement": "Environnement & Développement durable",
-        "presse": "Presse & Médias"
+        "presse": "Presse & Médias",
+        "autre": "Autre"
       },
       "countries": {
         "gabon": "GABON",
@@ -222,7 +223,7 @@
     "badge": "Actualités du Forum",
     "titre1": "Les Actualités",
     "titre2": "du Forum",
-    "sousTitre": "Retrouvez ici toute l'actualité, les projets structurants et les moments forts du Forum de Libreville."
+    "sousTitre": "Retrouvez ici les annonces officielles, les communiqués, les interviews, ainsi que les informations relatives à la préparation du Forum International de Libreville."
   },
   "categories": {
     "communique": "Communiqués",

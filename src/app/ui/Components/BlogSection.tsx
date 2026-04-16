@@ -59,7 +59,7 @@ const BlogSection: React.FC<BlogProps> = ({
       <div className="max-w-7xl mx-auto px-6 mt-[-50px]">
         
         <div className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#162554] mb-4">
+          <h2 className="text-3xl md:text-4xl font-sans font-bold text-[#162554] mb-4">
             {t('header.titre1')} {t('header.titre2')}
           </h2>                    
           <div className="w-20 h-1 bg-[#C5A059]" />
@@ -70,19 +70,19 @@ const BlogSection: React.FC<BlogProps> = ({
           {/* --- SIDEBAR --- */}
           <aside className="lg:w-80 lg:order-2 space-y-10">
             <div>
-              <h3 className="text-xs font-black uppercase tracking-widest text-[#162554] mb-4">
+              <h3 className="text-xs font-extrabold uppercase tracking-widest text-[#162554] mb-4">
                 {t('sidebar.search')}
               </h3>
               <input 
                 type="text"
                 placeholder={t('sidebar.placeholder')}
-                className="w-full bg-slate-50 border border-slate-200 rounded-2xl py-3 px-5 focus:outline-none focus:border-[#C5A059] font-serif text-sm transition-all text-slate-700"
+                className="w-full bg-slate-50 border border-slate-200 rounded-2xl py-3 px-5 focus:outline-none focus:border-[#C5A059] font-sans text-sm transition-all text-slate-700"
                 onChange={(e) => onSearchChange(e.target.value)}
               />
             </div>
 
             <div>
-              <h3 className="text-xs font-black uppercase tracking-widest text-[#162554] mb-6">
+              <h3 className="text-xs font-extrabold uppercase tracking-widest text-[#162554] mb-6">
                 {t('sidebar.categories')}
               </h3>
               <div className="space-y-4">
@@ -101,7 +101,7 @@ const BlogSection: React.FC<BlogProps> = ({
                           <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
-                      <span className="ml-3 text-sm font-serif text-slate-600 group-hover:text-[#162554] transition-colors">
+                      <span className="ml-3 text-sm font-sans text-slate-600 group-hover:text-[#162554] transition-colors">
                         {cat.label}
                       </span>
                     </label>
@@ -127,7 +127,7 @@ const BlogSection: React.FC<BlogProps> = ({
             {isLoading ? (
               <div className="flex flex-col items-center justify-center py-20 space-y-4">
                  <div className="w-10 h-10 border-4 border-slate-200 border-t-[#C5A059] rounded-full animate-spin"></div>
-                 <p className="text-xs font-serif text-slate-400 uppercase tracking-widest">{t('status.loading')}</p>
+                 <p className="text-xs font-sans text-slate-400 uppercase tracking-widest">{t('status.loading')}</p>
               </div>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -137,7 +137,7 @@ const BlogSection: React.FC<BlogProps> = ({
                       <Link 
                       href={`${getLocalizedLink(locale, "/actualites")}/${article.slug}`}
                       className="block">
-                      <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem] mb-6 bg-slate-100 shadow-sm transition-all group-hover:shadow-xl">
+                      <div className="relative aspect-[16/10] overflow-hidden rounded-[0.5rem] mb-6 bg-slate-100 shadow-sm transition-all group-hover:shadow-xl">
                         <img 
                           src={article.image} 
                           alt={article.title} 
@@ -147,18 +147,18 @@ const BlogSection: React.FC<BlogProps> = ({
                       <div className="space-y-3">
                         <div className="flex flex-wrap gap-2">
                           {article.categories.map(c => (
-                            <span key={c} className="text-[9px] font-black uppercase tracking-widest text-[#C5A059] bg-[#C5A059]/10 px-2 py-0.5 rounded">
+                            <span key={c} className="text-[9px] font-extrabold uppercase tracking-widest text-[#C5A059] bg-[#C5A059]/10 px-2 py-0.5 rounded">
                               {c}
                             </span>
                           ))}
                         </div>
-                        <h3 className="text-xl font-serif font-bold text-[#162554] leading-tight group-hover:text-[#C5A059] transition-colors line-clamp-2 min-h-[3.2rem]">
+                        <h3 className="text-xl font-bold text-[#162554] leading-tight group-hover:text-[#C5A059] transition-colors line-clamp-2 min-h-[3.2rem]">
   {decodeHtml(article.title)}
 </h3>
-                        <p className="text-slate-500 font-serif text-sm leading-relaxed line-clamp-2 min-h-[2.5rem]">
+                        <p className="text-slate-500 font-sans text-sm leading-relaxed line-clamp-2 min-h-[2.5rem]">
   {decodeHtml(article.excerpt)}
 </p>
-                        <p className="text-slate-300 text-[10px] font-bold uppercase">
+                        <p className="text-slate-400 text-[10px] font-bold uppercase">
                           {formatDate(article.date, locale)}
                         </p>
                       </div>
@@ -167,7 +167,7 @@ const BlogSection: React.FC<BlogProps> = ({
                   ))
                 ) : (
                   <div className="col-span-full py-20 text-center border-2 border-dashed border-slate-100 rounded-[3rem]">
-                    <p className="text-slate-400 font-serif">{t('status.no_results')}</p>
+                    <p className="text-slate-400 font-sans">{t('status.no_results')}</p>
                   </div>
                 )}
               </div>
@@ -176,7 +176,7 @@ const BlogSection: React.FC<BlogProps> = ({
             {/* --- PAGINATION --- */}
             {paginationData.totalPages > 1 && (
               <div className="mt-20 pt-10 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-8">
-                <p className="text-[10px] font-black font-serif text-slate-400 uppercase tracking-widest">
+                <p className="text-[10px]  font-sans text-slate-400 uppercase tracking-widest">
                   {/* Utilisation de la clé avec paramètre count pour "Total : X articles" */}
                   {t('pagination.total', { count: paginationData.totalPosts })}
                 </p>
@@ -195,7 +195,7 @@ const BlogSection: React.FC<BlogProps> = ({
                       <button 
                         key={i + 1}
                         onClick={() => paginationData.onPageChange(i + 1)}
-                        className={`w-10 h-10 rounded-xl text-[11px] font-black font-serif transition-all ${
+                        className={`w-10 h-10 rounded-xl text-[11px]  font-sans transition-all ${
                           paginationData.currentPage === i + 1 
                           ? 'bg-[#0A1F44] text-white' 
                           : 'border border-slate-100 text-slate-400 hover:bg-slate-50'
